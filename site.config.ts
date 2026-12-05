@@ -13,7 +13,7 @@ export const site: SiteConfig = {
     colors: { accent: "#1a1a1a" },
   },
   logo: "/images/logo.jpg",
-  showNameWithLogo: true,
+  showNameWithLogo: false,
 
   hero: {
     eyebrow: "Event catering in Toronto",
